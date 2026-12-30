@@ -75,6 +75,25 @@ This framework is intended for individuals who:
 - Are planning their professional development.
 - Want a structured approach to reaching longer-term career goals.
 
+## Military-to-Civilian Career Transition
+
+The AI-Assisted Career Roadmap is also designed to support military members transitioning into civilian employment.
+
+Military experience often includes extensive leadership, operational coordination, logistics, resource management, training, administration, and technical capabilities. However, translating military responsibilities and experience into civilian job qualifications is not always straightforward.
+
+This framework helps transitioning service members:
+
+- Identify transferable skills gained through military service.
+- Translate military responsibilities into civilian workforce competencies.
+- Recognize how military training, education, and certifications apply to civilian careers.
+- Explore career opportunities beyond direct military occupational specialties.
+- Identify civilian qualifications and experience gaps.
+- Build a structured development plan for entering or advancing within the civilian workforce.
+
+The framework evaluates what an individual knows and can do rather than relying solely on military occupational titles or previous job classifications.
+
+The goal is to help individuals recognize the professional value of their experience and identify practical pathways into civilian careers.
+
 ## Guiding Principle
 
 Your current job title does not define your professional potential.
